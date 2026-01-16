@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="lime_cream">#DCE6C8</color>      <color name="pistachio_green">#45553d</color> <color name="olive_mist">#487129</color>      <color name="vanilla_beige">#E9E0D0</color>   <color name="pear_green">#B6C94F</color>      <color name="eco_dark_green">@color/olive_mist</color>
+
+    <color name="eco_light_green">@color/pear_green</color>
+
+    <color name="eco_bg">@color/vanilla_beige</color>
+
+    <color name="eco_text">#4E5A44</color> </resources>

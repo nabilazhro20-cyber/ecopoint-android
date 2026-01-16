@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pilih E-Wallet Tujuan"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#263238" />
+
+    <RadioGroup
+        android:id="@+id/rgEwallet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbDana"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DANA"
+            android:padding="8dp"
+            android:textColor="@color/black"/>
+        <RadioButton
+            android:id="@+id/rbGopay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GoPay"
+            android:padding="8dp"
+            android:textColor="@color/black"/>
+        <RadioButton
+            android:id="@+id/rbOvo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OVO"
+            android:padding="8dp"
+            android:textColor="@color/black"/>
+        <RadioButton
+            android:id="@+id/rbSpay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ShopeePay"
+            android:padding="8dp"
+            android:textColor="@color/black"/>
+    </RadioGroup>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Nomor HP E-Wallet">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etEwalletNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="phone"
+            android:textColor="@color/black"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>
